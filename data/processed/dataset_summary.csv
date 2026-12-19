@@ -1,0 +1,2 @@
+books,users,valid_ratings,train_rows,test_rows,test_ratio,removed_rows
+10000,53424,5976479,4781208,1195271,0.2,0

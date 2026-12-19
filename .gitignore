@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.csv
+!data/processed/dataset_summary.csv
+food_ratings.csv

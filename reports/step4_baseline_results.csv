@@ -1,0 +1,2 @@
+model,train_rows,test_rows,train_mean_rating,test_mse
+DummyRegressor (mean),4781208,1195271,3.919691425263239,0.9817993264612899

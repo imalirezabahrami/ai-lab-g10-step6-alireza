@@ -1,0 +1,3 @@
+model,users,train_rows,test_rows,k,mse,rmse
+DummyRegressor (mean),2500,224753,56207,0,0.9547879190434827,0.9771324982025122
+User-based collaborative filtering,2500,224753,56207,5,0.809498274255065,0.8997212202983016

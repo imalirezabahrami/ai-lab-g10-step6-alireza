@@ -1,0 +1,11 @@
+user_id,book_id,predicted_rating,authors,title
+27,24,5.0,"J.K. Rowling, Mary GrandPré","Harry Potter and the Goblet of Fire (Harry Potter, #4)"
+27,103,5.0,"Alexandre Dumas, Robin Buss",The Count of Monte Cristo
+27,225,5.0,John Steinbeck,East of Eden
+27,250,5.0,R.J. Palacio,Wonder
+27,464,5.0,Anonymous,Holy Bible: King James Version
+27,551,5.0,Kate Atkinson,Life After Life
+27,717,5.0,Kate Egan,The Hunger Games: Official Illustrated Movie Companion
+27,780,5.0,"Bill Watterson, G.B. Trudeau",Calvin and Hobbes
+27,1047,5.0,"Katherine Applegate, Patricia Castelao",The One and Only Ivan
+27,1175,5.0,Shannon Hale,"The Goose Girl (The Books of Bayern, #1)"
